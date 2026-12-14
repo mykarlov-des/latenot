@@ -1,4 +1,4 @@
-# Timezones for Mac (beta)
+# Late(Not) for Mac (Beta)
 
 See what time it is anywhere, at a glance. Scrub through the day to find a time that works across cities, with weather for each place.
 
